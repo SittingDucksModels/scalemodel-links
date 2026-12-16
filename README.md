@@ -166,6 +166,8 @@ Want to add links, see [Contributing](CONTRIBUTING.md).
  - [Ministere des Armees 🇫🇷/🇬🇧/🇩🇪/🇪🇸](http://www.memoiredeshommes.sga.defense.gouv.fr/en/article.php?larub=108) - The official site of the French Ministry of Defense with lots of technical drawings of (French) tanks
  - [WWII Aircraft Performance 🇬🇧](http://wwiiaircraftperformance.org/) - Website with hundreds of reports on US, UK, DE and JP WW2 aircraft performance and encounter reports
 
+- [JuJuBit Scale Calculator](https://jujubit.ai/pages/miniature-scale-calculator) - Converts figure heights between mm scales (28mm–75mm) and model ratios (1/72–1/6) with a visual size comparison.
+
 ## Tutorials
 - [Low cost DIY water tutorial - MarklinofSweden](https://youtu.be/2TwpB7sVMn8)
 - [Useful Tools for Scale Modellers - QuickKits](https://youtu.be/SmTBSX98ECY)
